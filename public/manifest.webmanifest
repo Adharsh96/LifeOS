@@ -1,0 +1,12 @@
+{
+  "name": "LifeOS — Personal Life-Management Platform",
+  "short_name": "LifeOS",
+  "description": "One place to manage your everyday digital life.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#6366f1",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
