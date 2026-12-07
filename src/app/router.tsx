@@ -3,8 +3,6 @@ import { createBrowserRouter, Navigate } from 'react-router-dom';
 export const router = createBrowserRouter(
   [
     { path: '/', element: <Navigate to="/dashboard" replace /> },
-    { path: '/login', element: <div>Login</div> },
-    { path: '/register', element: <div>Register</div> },
     { path: '/dashboard', element: <div>Dashboard</div> },
     { path: '/tasks', element: <div>Tasks</div> },
     { path: '/notes', element: <div>Notes</div> },
